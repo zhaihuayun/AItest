@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>热点狙击系统</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">▶</div>
+        <div>
+          <h1>热点狙击系统</h1>
+          <p>发现热点，比别人早30分钟</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a class="active" href="#"><span>⌂</span> Dashboard</a>
+        <a href="#"><span>♧</span> 热点榜 <em>HOT</em></a>
+        <a href="#"><span>◎</span> 关键词雷达</a>
+        <a href="#"><span>✎</span> 内容工厂</a>
+        <a href="#"><span>↗</span> 推送中心</a>
+        <a href="#"><span>▣</span> 账号素材库</a>
+        <a href="#"><span>◈</span> 任务 & 监控</a>
+        <a href="#"><span>▥</span> 数据分析</a>
+        <a href="#"><span>⚙</span> 设置中心</a>
+      </nav>
+
+      <div class="status-card">
+        <button>×</button>
+        <strong>实时推送开启中</strong>
+        <p><i></i> 已连接 Telegram</p>
+        <span>推送设置</span>
+      </div>
+
+      <div class="summary-card">
+        <h3>今日数据概览</h3>
+        <dl>
+          <dt>发现热点</dt><dd>1286</dd>
+          <dt>高热热点</dt><dd>28</dd>
+          <dt>推文生成</dt><dd>56</dd>
+          <dt>推送成功</dt><dd>42</dd>
+        </dl>
+      </div>
+
+      <div class="profile">
+        <div class="avatar">CH</div>
+        <div>
+          <strong>CryptoHunter <b>PRO</b></strong>
+          <p>@cryptohunter_x</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="dashboard">
+      <header class="topbar">
+        <div class="search">⌕ <span>搜索关键词 / 话题 / 用户</span><kbd>/</kbd></div>
+        <label class="filter-label">排除词 <input value="广告, 招聘, 水贴"></label>
+        <button class="icon-button">⚙</button>
+        <div class="top-actions"><span class="bell">🔔<i>12</i></span><span>?</span><span>⛶</span></div>
+      </header>
+
+      <section class="filters">
+        <div>
+          <p>平台</p>
+          <button class="selected">𝕏 (Twitter)</button>
+          <button>微博</button>
+          <button>贴吧</button>
+          <button>＋ 更多</button>
+        </div>
+        <div>
+          <p>分类</p>
+          <button class="selected">全部</button>
+          <button>Crypto</button>
+          <button>AI</button>
+          <button>地缘政治</button>
+          <button>趣事</button>
+          <button>整活/Meme</button>
+          <button>生活百科</button>
+        </div>
+        <div>
+          <p>时间窗口</p>
+          <button class="selected">15分钟</button>
+          <button>1小时</button>
+          <button>6小时</button>
+          <button>24小时</button>
+          <button>7天</button>
+        </div>
+        <div>
+          <p>地区</p>
+          <button class="selected">全球</button>
+          <button>中文圈</button>
+          <button>美国</button>
+          <button>日本</button>
+          <button>韩国</button>
+          <button>⚗ 筛选</button>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel hot-list">
+          <div class="panel-head">
+            <h2>实时热点榜</h2>
+            <span>更新于：11:23:45</span>
+            <button>⟳</button>
+          </div>
+          <div class="table-head"><span>#</span><span>话题 / 内容</span><span>平台</span><span>热度值</span><span>增速</span><span>趋势</span></div>
+          <div class="trend-row top">
+            <b>1</b><div><strong>OpenAI 发布 GPT-5 爆燃上线</strong><p>OpenAI 刚刚发布了 GPT-5，性能全面提升...</p></div><span>𝕏</span><meter value="98.5" max="100"></meter><em>+385%</em><svg viewBox="0 0 80 30"><polyline points="0,25 18,20 32,23 50,12 66,10 80,3"/></svg>
+          </div>
+          <div class="trend-row fire">
+            <b>2</b><div><strong>比特币突破 71,000 美元</strong><p>BTC 突破关键阻力位，市场情绪高涨...</p></div><span>微博</span><meter value="95.3" max="100"></meter><em>+268%</em><svg viewBox="0 0 80 30"><polyline points="0,26 16,22 28,18 44,21 61,9 80,5"/></svg>
+          </div>
+          <div class="trend-row fire">
+            <b>3</b><div><strong>中东局势再度紧张 以色列空袭叙利亚</strong><p>地缘冲突升级，油价短线拉升</p></div><span>𝕏</span><meter value="93.1" max="100"></meter><em>+212%</em><svg viewBox="0 0 80 30"><polyline points="0,22 12,19 24,17 42,14 58,8 80,9"/></svg>
+          </div>
+          <div class="trend-row">
+            <b>4</b><div><strong>特斯拉 FSD v12 即将推送</strong><p>马斯克：将是一次巨大飞跃</p></div><span>𝕏</span><meter value="89.7" max="100"></meter><em>+178%</em><svg viewBox="0 0 80 30"><polyline points="0,24 18,21 31,13 48,16 64,7 80,3"/></svg>
+          </div>
+          <div class="trend-row blue">
+            <b>5</b><div><strong>黑神话：悟空城市探险发现神秘地下室</strong><p>网友：细节拉满...</p></div><span>贴吧</span><meter value="78.6" max="100"></meter><em>+156%</em><svg viewBox="0 0 80 30"><polyline points="0,27 15,25 27,19 41,22 59,14 80,8"/></svg>
+          </div>
+          <div class="trend-row purple">
+            <b>6</b><div><strong>AI 生成视频工具 Sora 正式开放</strong><p>OpenAI Sora 内部公测用户开放测试</p></div><span>𝕏</span><meter value="76.2" max="100"></meter><em>+142%</em><svg viewBox="0 0 80 30"><polyline points="0,23 11,18 29,21 43,14 57,16 80,6"/></svg>
+          </div>
+          <div class="trend-row blue">
+            <b>7</b><div><strong>大学生校内添添大蒜突不适了</strong><p>这届大学生太有才了哈哈哈</p></div><span>微博</span><meter value="72.8" max="100"></meter><em>+126%</em><svg viewBox="0 0 80 30"><polyline points="0,26 14,23 25,25 42,18 61,12 80,10"/></svg>
+          </div>
+          <div class="trend-row">
+            <b>8</b><div><strong>全球多国爆发反政府示威</strong><p>多国民众走上街头 表达诉求</p></div><span>𝕏</span><meter value="70.4" max="100"></meter><em>+112%</em><svg viewBox="0 0 80 30"><polyline points="0,25 17,21 29,24 46,17 61,13 80,7"/></svg>
+          </div>
+          <a class="more-link" href="#">查看更多热点⌄</a>
+        </article>
+
+        <article class="panel detail-panel">
+          <div class="panel-head">
+            <h2>热点详情 <small>高热度 · AI</small></h2>
+            <span>ID: 20240520-001</span>
+            <button>↗</button><button>⌖</button><button>×</button>
+          </div>
+          <div class="post">
+            <div class="post-copy">
+              <h3>OpenAI 发布 GPT-5 爆燃上线</h3>
+              <p>𝕏（Twitter） · @OpenAI · 10 分钟前</p>
+              <blockquote>We are launching GPT-5 today.<br>Smarter. Faster. Stronger.<br>The next leap in AI intelligence. 🌐⚡<br>Try it here: openai.com/gpt5</blockquote>
+            </div>
+            <div class="post-image">GPT-5</div>
+          </div>
+          <div class="metrics">
+            <span>♡ 1.2K</span><span>↻ 8.7K</span><span>♡ 23.6K</span><span>▥ 2.3M</span><a href="#">查看原帖</a>
+          </div>
+          <div class="subgrid">
+            <section class="mini-card">
+              <h3>高赞评论 / 观点提炼</h3>
+              <div class="comment"><b>Elon Musk</b><span>@elonmusk · 8 分钟前</span><p>The future is here.</p><em>♡ 612　↻ 1.2K　◇ 8.9K</em></div>
+              <div class="comment"><b>Lex Fridman</b><span>@lexfridman · 9 分钟前</span><p>This is a significant step forward for humanity.</p><em>♡ 128　↻ 342　◇ 2.6K</em></div>
+              <div class="comment"><b>Chinese AI</b><span>@ai_chinese · 10 分钟前</span><p>中文大模型压力重大了...</p><em>♡ 45　↻ 67　◇ 892</em></div>
+            </section>
+            <section class="mini-card risk-card">
+              <h3>风险评估</h3>
+              <p>敏感性 <strong>低</strong></p>
+              <p>政治风险 <strong>低</strong></p>
+              <p>语言模型事故 <strong>极低</strong></p>
+              <p>蹭热风险 <strong>低</strong></p>
+              <p>适合发布 <strong>适合</strong></p>
+            </section>
+          </div>
+        </article>
+
+        <aside class="right-rail">
+          <section class="panel ai-card">
+            <h2>AI 摘要</h2>
+            <p>OpenAI 正式发布 GPT-5，性能大幅提升，在推理、多模态、长文本等方面均有突破，被视为 AI 领域的又一次重大跃迁。</p>
+            <h3>关键词</h3>
+            <div class="chips"><span>OpenAI</span><span>GPT-5</span><span>AI</span><span>大模型</span><span>发布</span></div>
+            <h3>传播倾向</h3>
+            <div class="sentiment"><span>积极</span><i><b></b></i><strong>82%</strong></div>
+            <div class="score">🔥 热度评分 <b>98.5</b><small>/100</small></div>
+          </section>
+          <section class="panel compose-card">
+            <h2>一键生成推文</h2>
+            <div class="tabs"><button class="active">快讯版</button><button>锐评版</button><button>Thread 版</button><button>Meme 版</button><button>带节奏版</button></div>
+            <textarea>刚刚！OpenAI 发布 GPT-5！
+性能全面提升，AI 圈彻底变天！
+未来已来，你准备好了吗？
+
+#GPT5 #OpenAI #AI</textarea>
+            <div class="compose-actions"><span>87 / 280</span><button>复制</button><button class="primary">一键发布至 X⌄</button></div>
+          </section>
+        </aside>
+
+        <article class="panel chart-panel">
+          <div class="panel-head">
+            <h2>关键词趋势</h2>
+            <div class="segmented"><button>1小时</button><button>6小时</button><button class="selected">24小时</button><button>7天</button></div>
+          </div>
+          <div class="legend"><span class="green">比特币 (BTC)</span><span class="blue-dot">OpenAI</span><span class="orange">中东局势</span><span class="purple-dot">特斯拉</span><span class="cyan">AI</span></div>
+          <div class="chart">
+            <svg viewBox="0 0 600 180" preserveAspectRatio="none">
+              <g class="grid-lines"><line x1="0" y1="30" x2="600" y2="30"/><line x1="0" y1="75" x2="600" y2="75"/><line x1="0" y1="120" x2="600" y2="120"/><line x1="0" y1="165" x2="600" y2="165"/></g>
+              <polyline class="l1" points="0,95 45,98 90,75 135,92 180,65 225,70 270,38 315,44 360,30 405,51 450,35 495,42 540,25 600,34"/>
+              <polyline class="l2" points="0,124 45,116 90,132 135,110 180,102 225,115 270,94 315,97 360,86 405,82 450,73 495,69 540,41 600,18"/>
+              <polyline class="l3" points="0,72 45,82 90,69 135,73 180,88 225,75 270,70 315,82 360,68 405,78 450,74 495,66 540,49 600,21"/>
+              <polyline class="l4" points="0,106 45,111 90,103 135,116 180,108 225,120 270,105 315,111 360,101 405,107 450,95 495,91 540,76 600,48"/>
+              <polyline class="l5" points="0,142 45,139 90,128 135,134 180,121 225,118 270,112 315,104 360,98 405,92 450,86 495,83 540,64 600,58"/>
+            </svg>
+            <div class="x-axis"><span>11:00</span><span>15:00</span><span>19:00</span><span>23:00</span><span>03:00</span><span>07:00</span><span>现在</span></div>
+          </div>
+        </article>
+
+        <article class="panel word-panel">
+          <h2>关键词云</h2>
+          <div class="word-cloud">
+            <span>OpenAI</span><b>比特币</b><em>特斯拉</em><small>芯片</small><strong>中东局势</strong><i>AI</i><span>马斯克</span><small>台湾</small><em>马斯克</em><b>神事件</b><span>美联储</span><strong>美韩关注</strong><i>地缘政治</i><small>搞事情</small><span>大学生野活</span>
+          </div>
+        </article>
+
+        <article class="panel donut-panel">
+          <h2>热点分布</h2>
+          <div class="donut-wrap">
+            <div class="donut"><span>1286<small>总热点数</small></span></div>
+            <ul>
+              <li><i class="x"></i>𝕏 (Twitter)<b>52.3%</b><strong>673</strong></li>
+              <li><i class="wb"></i>微博<b>25.7%</b><strong>331</strong></li>
+              <li><i class="tb"></i>贴吧<b>12.4%</b><strong>160</strong></li>
+              <li><i class="rd"></i>Reddit<b>6.3%</b><strong>81</strong></li>
+              <li><i class="ot"></i>其它<b>3.3%</b><strong>41</strong></li>
+            </ul>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
