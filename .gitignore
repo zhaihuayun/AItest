@@ -1,0 +1,4 @@
+firmware/sim/build/
+firmware/sim/samples/*.raw
+__pycache__/
+*.pyc

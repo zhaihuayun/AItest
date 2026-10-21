@@ -1,0 +1,13 @@
+{
+  "ax": 2.5,
+  "bx": 0.0,
+  "cx": 0.0,
+  "ay": 0.0,
+  "by": 2.5,
+  "cy": 0.0,
+  "z_front_mm10": 50,
+  "z_back_mm10": 80,
+  "rz_offset_deg10": 0,
+  "flip_when_front": 1,
+  "note": "系数直接得到 0.1 mm。默认 1 像素 = 0.25 mm，原点在检测图左上角。上线前用 host/calibrate.py 换成现场三点标定。"
+}
